@@ -18,7 +18,7 @@
     <description>Taller 2 - Juego Impostor API REST</description>
 
     <properties>
-        <java.version>25</java.version>
+        <java.version>23</java.version>
     </properties>
 
     <dependencies>
