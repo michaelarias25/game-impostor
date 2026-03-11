@@ -1,11 +1,6 @@
 package edu.co.ustavillavicencio.impostor.controller;
 
-import edu.co.ustavillavicencio.impostor.dto.request.CreateRoomRequest;
-import edu.co.ustavillavicencio.impostor.dto.request.JoinRoomRequest;
-import edu.co.ustavillavicencio.impostor.dto.response.PlayerJoinedResponse;
-import edu.co.ustavillavicencio.impostor.dto.response.RoomCreatedResponse;
-import edu.co.ustavillavicencio.impostor.dto.response.RoomDetailResponse;
-import edu.co.ustavillavicencio.impostor.service.RoomService;
+
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

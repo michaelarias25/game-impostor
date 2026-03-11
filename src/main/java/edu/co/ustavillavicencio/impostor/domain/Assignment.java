@@ -1,11 +1,11 @@
 package edu.co.ustavillavicencio.impostor.domain;
 
-import edu.co.ustavillavicencio.impostor.enums.Role;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import javax.management.relation.Role;
 import java.util.UUID;
 
 @Entity
